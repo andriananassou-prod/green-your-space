@@ -10,12 +10,14 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <main>
     <div class="page">
         <h1 class="page-title">Pricing</h1>
         <div class="tabs" role="tablist" aria-label="Billing period">
             <button class="tab is-active" role="tab" aria-selected="true" type="button">Monthly</button>
             <button class="tab" role="tab" aria-selected="false" type="button">Yearly</button>
         </div>
+        <section>      
         <div class="cards-container">
         <div class="card">
             <div class="card-body">
@@ -107,6 +109,7 @@
             <button class="secondary-button">Get Enterprise</button>
         </div>
         </div>
+        </section>
     </div>
     <script>
         document.querySelectorAll('.tab').forEach((tab) => {
@@ -120,5 +123,6 @@
             });
         });
     </script>
+    </main>
 </body>
 </html>
